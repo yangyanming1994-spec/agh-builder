@@ -1,9 +1,9 @@
 !
 ! Title: Peter Lowe's Blocklist
 ! Description: Blocklist with hostnames of ad and tracking servers
-! Version: 1.0.18.38
+! Version: 1.0.18.42
 ! Homepage: https://pgl.yoyo.org/adservers/
-! Last modified: 2026-12-02T09:16:03.062Z
+! Last modified: 2026-12-03T13:14:55.924Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -829,7 +829,6 @@
 ||agkn.com^
 ||agt.p.360.cn^
 ||ah-ha.com^
-||ahacdn.me^
 ||ahalogy.com^
 ||aheadday.com^
 ||aim4media.com^
@@ -1787,6 +1786,7 @@
 ||gothamads.com^
 ||gotraffic.net^
 ||gp.dejanews.com^
+||grammarbaby.com^
 ||grandfatherguitar.com^
 ||granlite.com^
 ||grapeshot.co.uk^
@@ -3090,6 +3090,7 @@
 ||swankysquare.com^
 ||swingslip.com^
 ||swordgoose.com^
+||synctrack.io^
 ||synonymoussticks.com^
 ||systemssummit.com^
 ||t.bawafx.com^
@@ -3259,12 +3260,14 @@
 ||tracker.cdnbye.com^
 ||tracker.colatv88xb.cc^
 ||tracker.icerocket.com^
+||tracker.metricool.com^
 ||tracker.mmdlv.it^
 ||tracker.optin-lead.com^
 ||tracker.samplicio.us^
 ||tracking.adstrategysites.com^
 ||tracking.casheddy.com^
 ||tracking.cybertips.uk^
+||tracking.effinity.fr^
 ||tracking.epicgames.com^
 ||tracking.gauchosurf.com^
 ||tracking.hostgator.com^
@@ -3367,6 +3370,7 @@
 ||understoodocean.com^
 ||undertone.com^
 ||unidentifiedanalytics.web.app^
+||unifybots.com^
 ||unloadyourself.com^
 ||unruly.co^
 ||unrulymedia.com^
