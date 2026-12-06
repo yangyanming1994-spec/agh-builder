@@ -1,9 +1,9 @@
 ! Title: sofmed DNS（白名单）
 ! Homepage: sofmed DNS提供
-! Version: 2026-12-06 11:06:51（北京时间）
+! Version: 2026-12-06 21:07:59（北京时间）
 ! Expires: 12 hours
 ! Description: 由 sofmed DNS独家提供
-! Total count: 4919
+! Total count: 4920
 @@||ndcpp.com^$important
 @@||dj.1688.com^$important
 @@||ndcimgs.com^$important
@@ -1909,6 +1909,7 @@
 @@||api.sec.miui.com^
 @@||api.vip.miui.com^
 @@||api.ximalaya.com^
+@@||api2.coolapk.com^
 @@||app-livraison.fr^
 @@||app-openbank.com^
 @@||app.bilibili.com^
