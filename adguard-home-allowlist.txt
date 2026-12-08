@@ -1,9 +1,9 @@
 ! Title: sofmed DNS（白名单）
 ! Homepage: sofmed DNS提供
-! Version: 2026-12-07 22:57:36（北京时间）
+! Version: 2026-12-08 12:54:22（北京时间）
 ! Expires: 12 hours
 ! Description: 由 sofmed DNS独家提供
-! Total count: 4920
+! Total count: 4918
 @@||ndcpp.com^$important
 @@||dj.1688.com^$important
 @@||ndcimgs.com^$important
@@ -439,7 +439,6 @@
 @@||u.10010.cn^
 @@||vmware.com^
 @@||wan.360.cn^
-@@||wcdnga.com^
 @@||wechat.com^
 @@||wk.idey.cn^
 @@||wwo.wps.cn^
@@ -1125,7 +1124,6 @@
 @@||stat.jseea.cn^
 @@||streamwish.to^
 @@||study.163.com^
-@@||sug.so.360.cn^
 @@||swa.gtimg.com^
 @@||t10.baidu.com^
 @@||t11.baidu.com^
