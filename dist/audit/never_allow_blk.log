@@ -1,4 +1,4 @@
-# never_allow_blk 剔除审计  2026-12-13 01:55:23
+# never_allow_blk 剔除审计  2026-12-13 15:47:53
 # 共 6 条
 # 格式: category / rule / hit / src
 encrypted_dns	||doh.dns.apple.com^	hit=doh.dns.apple.com	src=<unknown>
