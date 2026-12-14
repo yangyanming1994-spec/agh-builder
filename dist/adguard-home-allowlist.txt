@@ -1,9 +1,9 @@
 ! Title: sofmed DNS（白名单）
 ! Homepage: sofmed DNS提供
-! Version: 2026-12-13 23:48:12（北京时间）
+! Version: 2026-12-14 14:15:58（北京时间）
 ! Expires: 12 hours
 ! Description: 由 sofmed DNS独家提供
-! Total count: 4919
+! Total count: 5116
 @@||ndcpp.com^$important
 @@||dj.1688.com^$important
 @@||ndcimgs.com^$important
@@ -335,6 +335,7 @@
 @@||887788.vip^
 @@||91haoka.cn^
 @@||98win.fast^
+@@||9fbank.com^
 @@||a.9game.cn^
 @@||a1.qpic.cn^
 @@||acc.qq.com^
@@ -687,8 +688,11 @@
 @@||apvdelhi.com^
 @@||archluxe.vip^
 @@||azimishop.fr^
+@@||b.mibank.com^
 @@||baike.so.com^
 @@||bandizip.dev^
+@@||bank.svb.com^
+@@||banktoday.de^
 @@||bbs.mcmod.cn^
 @@||bdsmtest.org^
 @@||betlive11.fr^
@@ -945,12 +949,16 @@
 @@||arenascan.com^
 @@||assets.msn.cn^
 @@||astrohide.com^
+@@||at.dslbank.de^
 @@||aurea-ai.tech^
 @@||auth.wosms.cn^
 @@||b.bst.126.net^
 @@||b3logfile.com^
 @@||bamboolake.me^
 @@||bancaakros.it^
+@@||bankbridge.ai^
+@@||banki.onet.pl^
+@@||banklocal.net^
 @@||banner.dna.fi^
 @@||bce.baidu.com^
 @@||beequickly.cn^
@@ -981,6 +989,7 @@
 @@||cpu.baidu.com^
 @@||crl.apple.com^
 @@||css.tv.itc.cn^
+@@||d.hypobank.ch^
 @@||d.toutiao.com^
 @@||d0.sinaimg.cn^
 @@||d1.sinaimg.cn^
@@ -1024,6 +1033,7 @@
 @@||game.gtimg.cn^
 @@||gchat.qpic.cn^
 @@||get.sogou.com^
+@@||globalbank.us^
 @@||goldplain.pro^
 @@||gw.alicdn.com^
 @@||h5.sinaimg.cn^
@@ -1137,6 +1147,7 @@
 @@||tongji.edu.cn^
 @@||top.17173.com^
 @@||tousu.sina.cn^
+@@||tradabank.com^
 @@||tui.gtimg.com^
 @@||tv.xunlei.com^
 @@||uc.huorong.cn^
@@ -1231,6 +1242,7 @@
 @@||apt-update.com^
 @@||assetinzen.com^
 @@||assets.msn.com^
+@@||at.postbank.de^
 @@||avc.tapimg.com^
 @@||avidhosting.uk^
 @@||b.bdstatic.com^
@@ -1280,6 +1292,7 @@
 @@||cn.pornhub.com^
 @@||coastquill.com^
 @@||comfin.digital^
+@@||consorsbank.fr^
 @@||cre.dp.sina.cn^
 @@||crl3.apple.com^
 @@||crl4.apple.com^
@@ -1296,7 +1309,9 @@
 @@||d7.sina.com.cn^
 @@||d8.sina.com.cn^
 @@||da.mmarket.com^
+@@||da.rabobank.nl^
 @@||daporavico.com^
+@@||data.inbank.it^
 @@||data.youku.com^
 @@||deccaeycnc.com^
 @@||devuploads.com^
@@ -1347,6 +1362,7 @@
 @@||ib11.go2yd.com^
 @@||id-card.yun.cn^
 @@||id.oneplus.com^
+@@||ida.webank.com^
 @@||image.9game.cn^
 @@||image.quark.cn^
 @@||imediachile.cl^
@@ -1392,6 +1408,7 @@
 @@||mesu.apple.com^
 @@||midas.gtimg.cn^
 @@||mime.baidu.com^
+@@||mit.dslbank.de^
 @@||mm1.365dmp.com^
 @@||mm3.365dmp.com^
 @@||mmgame.qpic.cn^
@@ -1451,6 +1468,8 @@
 @@||store.oppo.com^
 @@||store.vivo.com^
 @@||suretyhood.pro^
+@@||swa.asnbank.nl^
+@@||swa.snsbank.nl^
 @@||taiga.maven.io^
 @@||teams.live.com^
 @@||telnetx-ai.com^
@@ -1575,6 +1594,7 @@
 @@||appcfg.v.qq.com^
 @@||appmsg.gzmtr.cn^
 @@||ascdn.baidu.com^
+@@||at.norisbank.de^
 @@||atomicwallet.si^
 @@||audaxsummit.com^
 @@||audio.xmcdn.com^
@@ -1677,6 +1697,7 @@
 @@||game.xiaomi.com^
 @@||ganni-outlet.fr^
 @@||gdown.baidu.com^
+@@||genesisbank.com^
 @@||gips2.baidu.com^
 @@||goto.target.com^
 @@||h5.dianping.com^
@@ -1705,6 +1726,7 @@
 @@||imgcache.qq.com^
 @@||imgsa.baidu.com^
 @@||inews.gtimg.com^
+@@||info.tidbank.no^
 @@||investinzen.com^
 @@||isite.baidu.com^
 @@||item.taobao.com^
@@ -1728,9 +1750,11 @@
 @@||mail.icloud.com^
 @@||mam.netease.com^
 @@||manus.monica.cn^
+@@||mdws.cwbank.com^
 @@||metrics.vrch.at^
 @@||mini2015.qq.com^
 @@||mirrors.163.com^
+@@||mit.postbank.de^
 @@||mix.sina.com.cn^
 @@||mparticle.uc.cn^
 @@||mpsapi.amap.com^
@@ -1745,6 +1769,7 @@
 @@||nav.porsche.com^
 @@||nestlab.digital^
 @@||nimg.ws.126.net^
+@@||nsc.iombank.com^
 @@||ocsp2.apple.com^
 @@||open.douyin.com^
 @@||osp.meituan.net^
@@ -1779,6 +1804,7 @@
 @@||skyapi.live.net^
 @@||souti-ims.sm.cn^
 @@||spring-plus.net^
+@@||ss.probanker.no^
 @@||stabilisarc.com^
 @@||static.e.189.cn^
 @@||static.mcmod.cn^
@@ -1993,6 +2019,7 @@
 @@||drive-h.quark.cn^
 @@||e.weather.com.cn^
 @@||easypeak.digital^
+@@||edge.postbank.de^
 @@||edwardscasey.com^
 @@||elmcrest.digital^
 @@||emeraldpeak.live^
@@ -2024,6 +2051,7 @@
 @@||haoka.lot-ml.com^
 @@||haokan.baidu.com^
 @@||hclips.ahcdn.com^
+@@||hi.wooribank.com^
 @@||hokashoeseur.com^
 @@||hopeblue.digital^
 @@||ideamornings.com^
@@ -2079,6 +2107,7 @@
 @@||new.vip.weibo.cn^
 @@||news.sina.com.cn^
 @@||next.itellyou.cn^
+@@||nexus.tdbank.com^
 @@||notes.icloud.com^
 @@||now.bdstatic.com^
 @@||nowpic.gtimg.com^
@@ -2086,7 +2115,15 @@
 @@||ossapi.baidu.com^
 @@||ossgw.alicdn.com^
 @@||p*.music.126.net^
+@@||p1.danskebank.dk^
+@@||p1.danskebank.fi^
+@@||p1.danskebank.ie^
 @@||p1.douyinpic.com^
+@@||p2.danskebank.dk^
+@@||p2.danskebank.fi^
+@@||p2.danskebank.ie^
+@@||p2.danskebank.no^
+@@||p2.danskebank.se^
 @@||p3.douyinpic.com^
 @@||p5.douyinpic.com^
 @@||p6.douyinpic.com^
@@ -2126,6 +2163,7 @@
 @@||s3.map.gtimg.com^
 @@||s3.su.bcebos.com^
 @@||s3.voicecloud.cn^
+@@||santanderbank.fr^
 @@||saomiao.bmcx.com^
 @@||scene.cup.com.cn^
 @@||search.youku.com^
@@ -2138,6 +2176,7 @@
 @@||sns.qzone.qq.com^
 @@||soft.imtt.qq.com^
 @@||srv.sec.miui.com^
+@@||ssdc.easybank.at^
 @@||static.clewm.net^
 @@||static.hdslb.com^
 @@||static.iqiyi.com^
@@ -2147,6 +2186,7 @@
 @@||steincoreina.biz^
 @@||storage.live.com^
 @@||support.vivo.com^
+@@||swa.regiobank.nl^
 @@||swap.stu.126.net^
 @@||sysdk.cl2009.com^
 @@||t.captcha.qq.com^
@@ -2257,6 +2297,7 @@
 @@||automotosport.net^
 @@||avatar.csdnimg.cn^
 @@||bankfrontedge.com^
+@@||banks.adpinfo.com^
 @@||bargelloperfum.fr^
 @@||beachwalkbali.com^
 @@||beamsuper.digital^
@@ -2304,6 +2345,7 @@
 @@||credit.heytap.com^
 @@||crueltylounge.com^
 @@||cstore.koubei.com^
+@@||ctp1.bforbank.com^
 @@||cyfrowaochrona.my^
 @@||data.bilibili.com^
 @@||data.sec.miui.com^
@@ -2321,6 +2363,7 @@
 @@||drive-pc.quark.cn^
 @@||dss0.bdstatic.com^
 @@||dss2.bdstatic.com^
+@@||edge.norisbank.de^
 @@||effect.snssdk.com^
 @@||entreprise-qr.com^
 @@||escooterfrance.fr^
@@ -2357,6 +2400,7 @@
 @@||imgopen.xmcdn.com^
 @@||ip.lx.netease.com^
 @@||kankan.xunlei.com^
+@@||karasserybank.com^
 @@||keengriffin.media^
 @@||labsclear.digital^
 @@||live.kuaishou.com^
@@ -2384,6 +2428,7 @@
 @@||mss0.bdstatic.com^
 @@||newgame.17173.com^
 @@||nishub1.10010.com^
+@@||nsc.ulsterbank.ie^
 @@||open.unionpay.com^
 @@||openapi.vmall.com^
 @@||openmobile.qq.com^
@@ -2450,6 +2495,7 @@
 @@||support.apple.com^
 @@||swimg1.hstdyf.com^
 @@||tb.himg.baidu.com^
+@@||teal.openbank.com^
 @@||thecubexguide.com^
 @@||themis.soulapp.cn^
 @@||tjs.sjs.sinajs.cn^
@@ -2471,6 +2517,8 @@
 @@||video3.pddpic.com^
 @@||videos.porsche.cn^
 @@||view.inews.qq.com^
+@@||visor.sberbank.ru^
+@@||wa.devolksbank.nl^
 @@||wappass.baidu.com^
 @@||web.yangkeduo.com^
 @@||webcast.amemv.com^
@@ -2479,6 +2527,7 @@
 @@||widget.mibbit.com^
 @@||widget.sndcdn.com^
 @@||wiki.biligame.com^
+@@||won.wooribank.com^
 @@||www.bytedance.com^
 @@||www.epicgames.com^
 @@||www.extscreen.com^
@@ -2596,6 +2645,7 @@
 @@||cedarfundhaven.com^
 @@||cepkyvvmteake.site^
 @@||cgcshlpzacjjg.site^
+@@||chatbot.akbank.com^
 @@||child.sec.miui.com^
 @@||chong.sec.miui.com^
 @@||ci.xiaohongshu.com^
@@ -2711,6 +2761,7 @@
 @@||lf-luna.qishui.com^
 @@||lgkfaoimorhkc.site^
 @@||lheaiqflgtsil.site^
+@@||link.healthbank.io^
 @@||ljxpbshzqmnxd.site^
 @@||login.m.taobao.com^
 @@||lrhkpzszyrhzl.site^
@@ -2731,6 +2782,7 @@
 @@||news.warhammer.com^
 @@||newspush.sinajs.cn^
 @@||noodlemagazine.com^
+@@||nsc.ulsterbank.com^
 @@||nstool.netease.com^
 @@||ntp.en.gifshow.com^
 @@||o2o.api.xiaomi.com^
@@ -2792,6 +2844,7 @@
 @@||stats.gc.apple.com^
 @@||steamcommunity.com^
 @@||survey.feelgood.cn^
+@@||swa.devolksbank.nl^
 @@||t2.xiaohongshu.com^
 @@||tbsone.imtt.qq.com^
 @@||th-a.pinduoduo.com^
@@ -2871,6 +2924,7 @@
 @@||archive.biliimg.com^
 @@||argentumplaceza.com^
 @@||assets-www.xbox.com^
+@@||at.deutsche-bank.de^
 @@||atwzxdiiutcqw.space^
 @@||auctusvault.digital^
 @@||auroranuinvest.info^
@@ -2935,6 +2989,7 @@
 @@||download.xunlei.com^
 @@||driftledger.digital^
 @@||dyinglightmerch.com^
+@@||e.synchronybank.com^
 @@||easyrentbyowner.com^
 @@||eboracumtribune.pro^
 @@||efektywnieexpert.pl^
@@ -2992,6 +3047,7 @@
 @@||laohuangli.bmcx.com^
 @@||lc-cn-n1-shared.com^
 @@||lguqvwvcjbjmn.space^
+@@||link.lloydsbank.com^
 @@||login.im.qcloud.com^
 @@||login.pinduoduo.com^
 @@||login.sendpulse.com^
@@ -3004,6 +3060,7 @@
 @@||member.aligames.com^
 @@||member.bilibili.com^
 @@||mibi.api.xiaomi.com^
+@@||mit.deutschebank.be^
 @@||mlfzxpeyfebpw.space^
 @@||mobile.appchina.com^
 @@||mobile.ximalaya.com^
@@ -3057,6 +3114,7 @@
 @@||silk.lx.netease.com^
 @@||snaooicdnsuas.space^
 @@||sofire.bdstatic.com^
+@@||ss.bankingreview.nl^
 @@||stablepower.digital^
 @@||static.biligame.com^
 @@||static.deepseek.com^
@@ -3165,6 +3223,7 @@
 @@||credit-moins-cher.fr^
 @@||crestfieldgrove.site^
 @@||cryptogene21.digital^
+@@||cs.bankmillennium.pl^
 @@||cuisine-lucullus.com^
 @@||d*.static.yximgs.com^
 @@||dasberlinerhotel.com^
@@ -3176,6 +3235,7 @@
 @@||dsp.mp.microsoft.com^
 @@||dy-pic0.iqiyipic.com^
 @@||e.customeriomail.com^
+@@||edge.bangkokbank.com^
 @@||ekspresowefinanse.pl^
 @@||entrepreneurlegal.fr^
 @@||epargne-trepublic.fr^
@@ -3192,6 +3252,7 @@
 @@||gamebox.sec.miui.com^
 @@||geminihospitality.in^
 @@||get.neofinancial.com^
+@@||go.keybankcenter.com^
 @@||grs.hihonorcloud.com^
 @@||guilderleighmews.pro^
 @@||hls*-cf.xnxx-cdn.com^
@@ -3212,6 +3273,7 @@
 @@||meizu.coapi.moji.com^
 @@||members.bitcomet.com^
 @@||message.bilibili.com^
+@@||mit.deutsche-bank.de^
 @@||mobile.pinduoduo.com^
 @@||mobile.yangkeduo.com^
 @@||mpush-api.aliyun.com^
@@ -3219,6 +3281,7 @@
 @@||mypackagearrival.com^
 @@||nav.browser.miui.com^
 @@||official.paymaya.com^
+@@||omni.cn.saxobank.com^
 @@||openap-alps.51y5.net^
 @@||opencloud.wostore.cn^
 @@||oppo.yidianzixun.com^
@@ -3257,13 +3320,17 @@
 @@||schild-vaultaris.org^
 @@||seller.pinduoduo.com^
 @@||seller.yangkeduo.com^
+@@||service.hcob-bank.de^
 @@||service.mkey.163.com^
 @@||share.myfreecams.com^
 @@||sjws.ssl.qihucdn.com^
 @@||spcsz.cdn.bcebos.com^
 @@||sr-cdn.azureedge.net^
+@@||ssg.isabellabank.com^
 @@||static.spankbang.com^
 @@||static.yangkeduo.com^
+@@||stbg.standardbank.cd^
+@@||stbg.standardbank.mu^
 @@||steamcommnnunity.com^
 @@||storage.wikawika.xyz^
 @@||store.oppomobile.com^
@@ -3276,10 +3343,12 @@
 @@||vcode-od.vivo.com.cn^
 @@||vdownload.hembed.com^
 @@||w.pandora.xiaomi.com^
+@@||w3.aktionaersbank.de^
 @@||wannianrili.bmcx.com^
 @@||wbapp.mobile.sina.cn^
 @@||widget.tianqiapi.com^
 @@||wmapi-mt.meituan.com^
+@@||www.bankofcounty.com^
 @@||www.jetbrains.com.cn^
 @@||www.mydockfinder.com^
 @@||www.siyuan-note.club^
@@ -3310,6 +3379,7 @@
 @@||api.sec.intl.miui.com^
 @@||api.sms.intl.miui.com^
 @@||apimobile.meituan.com^
+@@||app.link.livibank.com^
 @@||appgallery.huawei.com^
 @@||arditoscambiatura.net^
 @@||areasegura30horas.com^
@@ -3317,6 +3387,7 @@
 @@||attester-recharges.fr^
 @@||betriviera-casiino.fr^
 @@||brightlinegazette.net^
+@@||bup.bankofamerica.com^
 @@||cache.video.iqiyi.com^
 @@||caferacerpneus.com.br^
 @@||canyonlattice.digital^
@@ -3350,6 +3421,7 @@
 @@||download.deepseek.com^
 @@||dpmtpush.dianping.com^
 @@||dxcloud.episerver.net^
+@@||edge.deutsche-bank.de^
 @@||edith.xiaohongshu.com^
 @@||eiffage-espacepro.com^
 @@||evolvecontruction.com^
@@ -3428,9 +3500,11 @@
 @@||smsks1.cmpassport.com^
 @@||sns-img-qn.xhscdn.com^
 @@||spartaindependent.com^
+@@||ss.thaicreditbank.com^
 @@||stars.shuqireader.com^
 @@||static-web.mimikko.cn^
 @@||stats.uptimerobot.com^
+@@||stbg.standardbank.com^
 @@||store.heytapimage.com^
 @@||store.is.autonavi.com^
 @@||syndicatedsearch.goog^
@@ -3442,6 +3516,7 @@
 @@||vdownload-*.sb-cd.com^
 @@||verify.cmpassport.com^
 @@||vpv-ger.azureedge.net^
+@@||web.bankofscotland.de^
 @@||workbuddy.tencent.com^
 @@||www.cloudflare-cn.com^
 @@||www.mercedes-benz.com^
@@ -3455,11 +3530,13 @@
 @@||1wincassinos-france.fr^
 @@||abtestvm.bytedance.com^
 @@||acces-referencement.fr^
+@@||adebis.shinseibank.com^
 @@||ads.console.aliyun.com^
 @@||aikanvod.miguvideo.com^
 @@||alikorkmaznakliyat.com^
 @@||allcornersprestige.org^
 @@||allrightchildbirth.com^
+@@||alpha.go.levelbank.com^
 @@||android.googleapis.com^
 @@||api.game.intl.miui.com^
 @@||api.kingdata.ksyun.com^
@@ -3487,6 +3564,7 @@
 @@||containerstahlhaus.com^
 @@||courier.push.apple.com^
 @@||crashlogs.whatsapp.net^
+@@||csvt002.harrisbank.com^
 @@||cuhk.au1.qualtrics.com^
 @@||currentbody-polska.com^
 @@||d-pxy-access.xxpkg.com^
@@ -3502,6 +3580,7 @@
 @@||e8999.b.akamaiedge.net^
 @@||e9957.b.akamaiedge.net^
 @@||ecard.shenzhentong.com^
+@@||email.news.postbank.de^
 @@||fc-feed.cdn.bcebos.com^
 @@||fe-video-qc.xhscdn.com^
 @@||feedback.intl.miui.com^
@@ -3516,6 +3595,8 @@
 @@||hls-hw.xvideos-cdn.com^
 @@||honor.zuimeitianqi.com^
 @@||im.alimebot.taobao.com^
+@@||image.kfw-ipex-bank.de^
+@@||images.e.hillsbank.com^
 @@||img-hw.xvideos-cdn.com^
 @@||img-l3.xvideos-cdn.com^
 @@||img.galaxyappstore.com^
@@ -3539,6 +3620,7 @@
 @@||oauth.secure.pixiv.net^
 @@||obituaries.thestar.com^
 @@||obituaries.toacorn.com^
+@@||omni.synchronybank.com^
 @@||onegoods.nosdn.127.net^
 @@||onekey1.cmpassport.com^
 @@||outexp-beta.cdn.qq.com^
@@ -3625,7 +3707,9 @@
 @@||store.steampowered.com^
 @@||storedl1.nearme.com.cn^
 @@||subscription.iqiyi.com^
+@@||svi.online.sberbank.ru^
 @@||temptationthemovie.com^
+@@||test.go.provident.bank^
 @@||tnc3-aliec2.snssdk.com^
 @@||tnc3-alisc1.snssdk.com^
 @@||tracking.intl.miui.com^
@@ -3638,6 +3722,8 @@
 @@||voduscdn.azureedge.net^
 @@||vweixinthumb.tc.qq.com^
 @@||wanproxy.yangkeduo.com^
+@@||webapp.epost.rhbank.no^
+@@||webapp.post.sr-bank.no^
 @@||widget.ezidebit.com.au^
 @@||widget.rave.office.net^
 @@||www.chinaunicom.com.cn^
@@ -3665,6 +3751,7 @@
 @@||ali-ky.video.yximgs.com^
 @@||andescapitalgpt.digital^
 @@||api-unionid.meituan.com^
+@@||app.zmail.zionsbank.com^
 @@||astrategy.beacon.qq.com^
 @@||athenschronicle.digital^
 @@||audid-api-sg.taobao.com^
@@ -3681,6 +3768,7 @@
 @@||cse.avlyun.sec.miui.com^
 @@||ctldl.windowsupdate.com^
 @@||cumbrevalimorena-es.pro^
+@@||data.alerts.postbank.de^
 @@||data.digital.costco.com^
 @@||developer.extscreen.com^
 @@||down-tencent.huorong.cn^
@@ -3690,11 +3778,14 @@
 @@||e3913.cd.akamaiedge.net^
 @@||e5019.e2.akamaiedge.net^
 @@||edu-image.nosdn.127.net^
+@@||email.news.norisbank.de^
 @@||espanolcentromerida.com^
 @@||etl-xlmc-ssl.sandai.net^
 @@||f-gear.ec-optimizer.com^
 @@||fastconn-api.iot.360.cn^
+@@||fcbanking.fmservice.com^
 @@||firebase.googleapis.com^
+@@||firstbank.fmservice.com^
 @@||flash.sec.intl.miui.com^
 @@||fp-it.fengkongcloud.com^
 @@||guest-reserv-463918.com^
@@ -3762,6 +3853,7 @@
 @@||upos-sz-*.bilivideo.com^
 @@||vodkgeyttp8.vod.126.net^
 @@||vodkgeyttp9.vod.126.net^
+@@||web.hikari-softbank.com^
 @@||webcast-open.douyin.com^
 @@||webstatic.hoyoverse.com^
 @@||www-env.dropbox-dns.com^
@@ -3775,6 +3867,7 @@
 @@||abenetgeneralservices.ca^
 @@||access1.tpns.tencent.com^
 @@||activity.huaweicloud.com^
+@@||agility.citizensbank.com^
 @@||alamantourandtravels.com^
 @@||amber-moss-stulmgrao.pro^
 @@||amplitude.map.fastly.net^
@@ -3791,9 +3884,11 @@
 @@||cloudcontrol.live.360.cn^
 @@||cms-image.cdn.bcebos.com^
 @@||cnbj1.fds.api.xiaomi.com^
+@@||data.alerts.norisbank.de^
 @@||data.promo.timhortons.ca^
 @@||develope-oss.lanzoug.com^
 @@||dianfeijisuanqi.bmcx.com^
+@@||dollarbank.fmservice.com^
 @@||dorangesource.alicdn.com^
 @@||down.anticheatexpert.com^
 @@||dubaji-api.zhhainiao.com^
@@ -3801,7 +3896,9 @@
 @@||dw-data-channel.quark.cn^
 @@||e212585.b.akamaiedge.net^
 @@||elzbietabutikwarszawa.pl^
+@@||email.alerts.postbank.de^
 @@||email.elitedangerous.com^
+@@||forms.bankersalmanac.com^
 @@||forum.notebookreview.com^
 @@||frontier.byteoversea.com^
 @@||fs-im-kefu.7moor-fs1.com^
@@ -3810,6 +3907,7 @@
 @@||gecko-sg.byteoversea.com^
 @@||growth-pa.googleapis.com^
 @@||guarantee.cdn.bcebos.com^
+@@||hausbank-ssk-cuxhaven.de^
 @@||healthdata.dbankcloud.cn^
 @@||horizontermevance-ch.com^
 @@||httpdns-api.aliyuncs.com^
@@ -3839,6 +3937,7 @@
 @@||protect.dev.sec.miui.com^
 @@||proxy-mob-cld.alicdn.com^
 @@||qn-static-tap.tapimg.com^
+@@||relay.southatlantic.bank^
 @@||reshub.qqvideo.gtimg.com^
 @@||resolver.gslb.mi-idc.com^
 @@||s3.cn-east-1.qiniucs.com^
@@ -3848,6 +3947,7 @@
 @@||sf3-ttcdn-tos.pstatp.com^
 @@||sistemaimpresaitalia.com^
 @@||skyapi.onedrive.live.com^
+@@||sms.business.postbank.de^
 @@||sns-avatar-qc.xhscdn.com^
 @@||static-*.xvideos-cdn.com^
 @@||static.fengkongcloud.com^
@@ -3858,6 +3958,7 @@
 @@||translate.googleapis.com^
 @@||turing.captcha.gtimg.com^
 @@||tvepg.pandora.xiaomi.com^
+@@||unsubscribe.interbank.pe^
 @@||upload-images.jianshu.io^
 @@||v*-fq-tts.fqnovelvod.com^
 @@||v3-fq-tts.fqnovelvod.com^
@@ -3882,6 +3983,7 @@
 @@||api.tiantiantiaosheng.com^
 @@||apischedule.ksyungslb.com^
 @@||app-center.cdn.bcebos.com^
+@@||app.commercialbank.53.com^
 @@||appsec-mobile.meituan.com^
 @@||aquatitewaterproofing.com^
 @@||article.zlink.toutiao.com^
@@ -3903,17 +4005,23 @@
 @@||cos.ap-seoul.myqcloud.com^
 @@||cos.ap-tokyo.myqcloud.com^
 @@||cp2-cdn-play.funshion.com^
+@@||data.business.postbank.de^
+@@||data.updates.openbank.com^
+@@||dcjm-tms.gestalterbank.de^
 @@||e7876.dscg.akamaiedge.net^
 @@||edge.activity.windows.com^
+@@||email.alerts.norisbank.de^
 @@||ezsportsbettingonline.com^
 @@||fcount-api.webapp.163.com^
 @@||feedback-api.aliyuncs.com^
 @@||gamebox.sec.intl.miui.com^
+@@||haaranalyse.bankofhair.de^
 @@||honor-h5.zuimeitianqi.com^
 @@||hot.browser.intl.miui.com^
 @@||hotelsignalval-fm2o.world^
 @@||httpdns-sdk.n.netease.com^
 @@||ilmainenkonsultaation.net^
+@@||images.info.resursbank.se^
 @@||insideruser.microsoft.com^
 @@||jupiter.intl.sys.miui.com^
 @@||lf*-cdn-tos.bytegoofy.com^
@@ -3939,8 +4047,10 @@
 @@||p11-webcast.douyinpic.com^
 @@||p3-novel-sign.byteimg.com^
 @@||pre-cache.video.iqiyi.com^
+@@||prealpha.go.levelbank.com^
 @@||profile-avatar.csdnimg.cn^
 @@||publish-pic-cpu.baidu.com^
+@@||relay.bankofbotetourt.com^
 @@||s3-us-east-1.ossfiles.com^
 @@||s3.cn-north-1.qiniucs.com^
 @@||s3.cn-south-1.qiniucs.com^
@@ -4114,6 +4224,7 @@
 @@||static-cdn77.xnxx-cdn.com^
 @@||static-ss.xvideos-cdn.com^
 @@||staticimg.yidianzixun.com^
+@@||stbg.bankonline.sboff.com^
 @@||tieba-ares.cdn.bcebos.com^
 @@||union-httpdns.gslb.yy.com^
 @@||unisdk.update.netease.com^
@@ -4142,10 +4253,16 @@
 @@||click.virt.exacttarget.com^
 @@||computemaster.bxcearth.com^
 @@||d*-magic.static.yximgs.com^
+@@||data.dev-ajo.caixabank.com^
+@@||data.novedades.openbank.es^
 @@||datacenter.live.qcloud.com^
 @@||diagnostics.googleapis.com^
 @@||download-cdn.jetbrains.com^
 @@||download.windowsupdate.com^
+@@||email.business.postbank.de^
+@@||email.devnews.norisbank.de^
+@@||email.uat.news.postbank.de^
+@@||hairanalysis.bankofhair.eu^
 @@||hub5idx.v6.shub.sandai.net^
 @@||jianzhan-fe.cdn.bcebos.com^
 @@||krystyna-andrzej-krakow.pl^
@@ -4171,6 +4288,7 @@
 @@||pdfsuperhero.azureedge.net^
 @@||qcloudimg.tencent-cloud.cn^
 @@||radiofrance.targetspot.com^
+@@||ready.capitalbankgroup.com^
 @@||register.xmpush.xiaomi.com^
 @@||resources.jetbrains.com.cn^
 @@||safebrowsing.urlsec.qq.com^
@@ -4191,6 +4309,7 @@
 @@||v5-novelapp.fqnovelvod.com^
 @@||v9-novelapp.fqnovelvod.com^
 @@||vpushort-stsdk.vivo.com.cn^
+@@||web.uat.test.sparebank1.no^
 @@||wwwimage-tve.cbsstatic.com^
 @@||yanxuan-item.nosdn.127.net^
 @@||*.captcha-open.aliyuncs.com^
@@ -4226,8 +4345,10 @@
 @@||cybertraceinvestigation.com^
 @@||data.diagnostics.office.com^
 @@||data.services.jetbrains.com^
+@@||data.uat.test.sparebank1.no^
 @@||e292837.dscb.akamaiedge.net^
 @@||elainesibemambientes.com.br^
+@@||email.news.deutsche-bank.de^
 @@||empresacomseguranca.digital^
 @@||free-aos-cdn-image.amap.com^
 @@||gamedelivery.cdn.bcebos.com^
@@ -4254,12 +4375,14 @@
 @@||p01-ckdatabasews.icloud.com^
 @@||p3-passport.byteacctimg.com^
 @@||pcdn-monitor.cdn.bcebos.com^
+@@||products.gobankingrates.com^
 @@||safebrowsing.googleapis.com^
 @@||smtp.focusgroupresearch.com^
 @@||srv.greenguard.sec.miui.com^
 @@||starling-sg.byteoversea.com^
 @@||static-captcha.aliyuncs.com^
 @@||study-image.nos.netease.com^
+@@||supporters.redbankgreen.com^
 @@||tx2-course.video.yximgs.com^
 @@||tynt.com.cdn.cloudflare.net^
 @@||update.appstore.vivo.com.cn^
@@ -4277,6 +4400,8 @@
 @@||api.miui.security.xiaomi.com^
 @@||apkrep.ff.avast.sec.miui.com^
 @@||apm-log-upload-v6.mihoyo.com^
+@@||app.governmentbanking.53.com^
+@@||app.healthcarebanking.53.com^
 @@||arms-retcode-sg.aliyuncs.com^
 @@||australianvouchers-ks502.ink^
 @@||bdyingxiaocms.cdn.bcebos.com^
@@ -4286,11 +4411,16 @@
 @@||captcha-gray.zt.kuaishou.com^
 @@||click.instantink.hpsmart.com^
 @@||console-intl.huaweicloud.com^
+@@||content22.citibankonline.com^
+@@||cookies.capitalbankgroup.com^
 @@||cos.ap-hongkong.myqcloud.com^
 @@||cos.ap-shanghai.myqcloud.com^
 @@||cos.sa-saopaulo.myqcloud.com^
 @@||crm-cdn.peek-cloppenburg.com^
 @@||data-drcn.push.dbankcloud.cn^
+@@||data.alerts.deutsche-bank.de^
+@@||data.uatbusiness.postbank.de^
+@@||data.wealth.deutsche-bank.de^
 @@||dl.delivery.mp.microsoft.com^
 @@||dragate-cn.dc.heytapmobi.com^
 @@||e3f49eaa46b57.cdn.sohucs.com^
@@ -4299,6 +4429,7 @@
 @@||fastly3.cedexis.fastlylb.net^
 @@||fin-ingress-ele.aliyuncs.com^
 @@||footprints-pa.googleapis.com^
+@@||harbor.freestorefoodbank.org^
 @@||hyperos.developer.xiaomi.com^
 @@||immersionpelletsuffocate.com^
 @@||jhk-cdn-mampic.hismarttv.com^
@@ -4310,23 +4441,29 @@
 @@||mhc-xpana-eu.myhomescreen.tv^
 @@||notifications.googleapis.com^
 @@||oalipay-dl-django.alicdn.com^
+@@||pages.contact.umpquabank.com^
+@@||pages.e.chooseumpquabank.com^
 @@||pcvideoaliyun.titan.mgtv.com^
 @@||preview-jupiter.sys.miui.com^
 @@||r2---sn-2x3elnel.gvt1-cn.com^
 @@||r3---sn-2x3elnel.gvt1-cn.com^
 @@||r3---sn-2x3elnes.gvt1-cn.com^
+@@||renaultbankdirekt.efscle.com^
 @@||render-server.cdn.bcebos.com^
+@@||server.maquininhasz7bank.com^
 @@||sf6-cdn-tos.douyinstatic.com^
 @@||stats.britishbaseball.org.uk^
 @@||store.fastly.steamstatic.com^
 @@||uc-titans-cn.heytapimage.com^
 @@||upos-*-mirror*.akamaized.net^
 @@||upos-*-mirror*.bilivideo.com^
+@@||webapp.epost.sparebank1oa.no^
 @@||*.captcha-open-b.aliyuncs.com^
 @@||apd-ugcvlive.apdcdn.tc.qq.com^
 @@||api-rec.stellar.intl.miui.com^
 @@||api.accelerator.intl.miui.com^
 @@||api.competition.intl.miui.com^
+@@||app.commercialbanknews.53.com^
 @@||b2b-web-public.cdn.bcebos.com^
 @@||blogger.googleusercontent.com^
 @@||broadcastlv.chat.bilibili.com^
@@ -4342,9 +4479,18 @@
 @@||cos.ap-guangzhou.myqcloud.com^
 @@||cos.ap-singapore.myqcloud.com^
 @@||cos.eu-frankfurt.myqcloud.com^
+@@||data.accionista.caixabank.com^
+@@||data.clientes.caixabankpc.com^
+@@||data.devinvestmentbank.db.com^
+@@||data.uat.business.postbank.de^
+@@||data.uatinvestmentbank.db.com^
 @@||desjardins-securities-app.com^
 @@||download-cdn.jetbrains.com.cn^
+@@||email.alerts.deutsche-bank.de^
+@@||email.uatbusiness.postbank.de^
 @@||hub5btmain.v6.shub.sandai.net^
+@@||image.kfw-entwicklungsbank.de^
+@@||info.rewards.commercebank.com^
 @@||ip-info.ff.avast.sec.miui.com^
 @@||jianzhan-image.cdn.bcebos.com^
 @@||kwiktrip-surprisepresents.com^
@@ -4378,22 +4524,33 @@
 @@||sf6-cdn-tos.toutiaostatic.com^
 @@||shazam-insights.cdn-apple.com^
 @@||shijuezhongguo.cdn.bcebos.com^
+@@||sms.business.deutsche-bank.de^
 @@||store.steamchina.queniuam.com^
 @@||tjswindowinsulationrepair.com^
 @@||v20.events.data.microsoft.com^
 @@||vod-settings.bytedanceapi.com^
 @@||weather-api-cn.allawntech.com^
+@@||webapp.uat.test.sparebank1.no^
 @@||xn--vhq3x51dn9bivas49nfps.com^
 @@||01-edito-atf-laplacemedia-7.fr^
 @@||activity.browser.intl.miui.com^
+@@||app.merchant.bankofamerica.com^
 @@||authrecaptcha-metabusiness.com^
 @@||bachmann.blob.core.windows.net^
 @@||banvenez.blob.core.windows.net^
 @@||cdn-10049480.file.myqcloud.com^
 @@||cdn1d-static-shared.phncdn.com^
 @@||click.mailing.ticketmaster.com^
+@@||content.connexion.hellobank.fr^
 @@||cue639jsce093-p9nworldstun.com^
+@@||data.business.deutsche-bank.de^
+@@||data.notification.openbank.com^
+@@||data.servicemail.danskebank.dk^
 @@||dualstack-a.apilocate.amap.com^
+@@||email.devinvestmentbank.db.com^
+@@||email.devnews.deutsche-bank.de^
+@@||email.uat.business.postbank.de^
+@@||email.uatinvestmentbank.db.com^
 @@||emas-link-service.aliyuncs.com^
 @@||financialservicesonline.com.au^
 @@||global-search.browser.miui.com^
@@ -4407,6 +4564,7 @@
 @@||leasecom.blob.core.windows.net^
 @@||lf-sourcecdn-tos.bytegecko.com^
 @@||lifemakeovermysg.archosaur.com^
+@@||links.insurance.lloydsbank.com^
 @@||logging.diagnostics.office.com^
 @@||media-consumer365.desigual.com^
 @@||metrics1-drcn.dt.dbankcloud.cn^
@@ -4428,11 +4586,13 @@
 @@||p9-heycan-hgt-sign.byteimg.com^
 @@||p9-novelfm-sign.novelfmpic.com^
 @@||p9-reading-sign.fqnovelpic.com^
+@@||pages.connect.columbiabank.com^
 @@||picasso-static.xiaohongshu.com^
 @@||plog.xbp.io.cdn.cloudflare.net^
 @@||prod-chat-kimi-tos.moonshot.cn^
 @@||rr*---sn-*.xn--ngstr-lra8j.com^
 @@||s3-hnapuhdd-cdn.didistatic.com^
+@@||secureforms.bankersalmanac.com^
 @@||sentry.epay.ntes53.netease.com^
 @@||skydrivesync.policies.live.net^
 @@||tnc16-useast1a.byteoversea.com^
@@ -4446,10 +4606,17 @@
 @@||content-autofill.googleapis.com^
 @@||cos.ap-beijing-fsi.myqcloud.com^
 @@||crazyegg.com.cdn.cloudflare.net^
+@@||data.devwealth.deutsche-bank.de^
+@@||data.uatwealth.deutsche-bank.de^
+@@||dcjm-tms.volksbank-stuttgart.de^
 @@||dinamicx.alibabausercontent.com^
 @@||eastus.api.speech.microsoft.com^
+@@||email.business.deutsche-bank.de^
+@@||email.dev.news.deutsche-bank.de^
+@@||email.uat.news.deutsche-bank.de^
 @@||fe-resource-cors.cdn.bcebos.com^
 @@||fe3cr.delivery.mp.microsoft.com^
+@@||globalbanking.wolterskluwer.com^
 @@||gmscompliance-pa.googleapis.com^
 @@||housepaintersfortlauderdale.com^
 @@||imageoss.com.cdn.cloudflare.net^
@@ -4499,11 +4666,15 @@
 @@||cos.ap-shanghai-fsi.myqcloud.com^
 @@||cos.ap-shenzhen-fsi.myqcloud.com^
 @@||cros-updates-serving.appspot.com^
+@@||data.alerts.business.postbank.de^
+@@||data.uat.alerts.deutsche-bank.de^
 @@||digitalassetlinks.googleapis.com^
 @@||drpf-l36.proxima.nie.netease.com^
+@@||email.news.investmentbank.db.com^
 @@||error.fc2.com.cdn.cloudflare.net^
 @@||hdtu.oss-cn-beijing.aliyuncs.com^
 @@||in-protect-dev.sec.intl.miui.com^
+@@||info.bankintelligence.fiserv.com^
 @@||internal-amis-res.cdn.bcebos.com^
 @@||khanmarine.blob.core.windows.net^
 @@||lf3-card-system.searchpstatp.com^
@@ -4539,8 +4710,11 @@
 @@||sgtm.wimdu.nl.cdn.cloudflare.net^
 @@||sgtm.wimdu.pl.cdn.cloudflare.net^
 @@||shine.com.global.prod.fastly.net^
+@@||sscapi.outerbanksjeeprentals.com^
 @@||static-mobilegame-1.biligame.net^
 @@||um6f0ru069.blob.core.windows.net^
+@@||unsub.markadsmal.islandsbanki.is^
+@@||unsubscribe.updates.openbank.com^
 @@||volcengine-kdocs-cache.wpscdn.cn^
 @@||vujpo85d1g.blob.core.windows.net^
 @@||web-mon-useast2a.byteoversea.com^
@@ -4556,13 +4730,18 @@
 @@||convertkit.com.cdn.cloudflare.net^
 @@||cos.na-siliconvalley.myqcloud.com^
 @@||credit-jfimage-cn.heytapimage.com^
+@@||data.devbusiness.deutsche-bank.de^
+@@||data.uatbusiness.deutsche-bank.de^
 @@||datasync-drcn.cloud.dbankcloud.cn^
 @@||download-cdn.clf.jetbrains.com.cn^
+@@||email.alerts.business.postbank.de^
+@@||email.uat.alerts.deutsche-bank.de^
 @@||errdom.oss-cn-heyuan.aliyuncs.com^
 @@||eum.instana.io.cdn.cloudflare.net^
 @@||fourier-videoclip-eu.allawnos.com^
 @@||fourier-videoclip-in.allawnos.com^
 @@||gasevinul.z1.web.core.windows.net^
+@@||information.atlanticunionbank.com^
 @@||iufostworldcongress-singapore.com^
 @@||jmacs.cn-zhangjiakou.aliyuncs.com^
 @@||kkuu.oss-cn-hongkong.aliyuncs.com^
@@ -4601,6 +4780,7 @@
 @@||3syd1z.oss-cn-beijing.aliyuncs.com^
 @@||agentratewww.blob.core.windows.net^
 @@||alaseelcleaningservicesabudhabi.ae^
+@@||app.go.bankintelligence.fiserv.com^
 @@||bam.nr-data.net.cdn.cloudflare.net^
 @@||bdvprestamos.blob.core.windows.net^
 @@||bugsnag.8x8.com.cdn.cloudflare.net^
@@ -4610,8 +4790,13 @@
 @@||chaoku.oss-cn-chengdu.aliyuncs.com^
 @@||cloudauth.cn-shanghai.aliyuncs.com^
 @@||cpu-baidu-com-block.cdn.bcebos.com^
+@@||data.dev.business.deutsche-bank.de^
+@@||data.uat.business.deutsche-bank.de^
+@@||dcjm-tms.hannoversche-volksbank.de^
 @@||device-provisioning.googleapis.com^
 @@||dmg-dd.oss-accelerate.aliyuncs.com^
+@@||email.devbusiness.deutsche-bank.de^
+@@||email.uatbusiness.deutsche-bank.de^
 @@||firebasecrashlytics.googleapis.com^
 @@||gtconligt.z38.web.core.windows.net^
 @@||gy8fe1.oss-cn-beijing.aliyuncs.com^
@@ -4646,6 +4831,7 @@
 @@||cdown883.oss-us-east-1.aliyuncs.com^
 @@||cn-shanghai.device.saf.aliyuncs.com^
 @@||cndjs-1251973891.coshk.myqcloud.com^
+@@||content.prev.connexion.hellobank.fr^
 @@||crt.comodoca.com.cdn.cloudflare.net^
 @@||cs-res-1258344699.file.myqcloud.com^
 @@||daxiu01.oss-accelerate.aliyuncs.com^
@@ -4653,6 +4839,8 @@
 @@||dsfdsfxcfddsf.blob.core.windows.net^
 @@||eaus2watcab01.blob.core.windows.net^
 @@||eaus2watcab02.blob.core.windows.net^
+@@||email.dev.business.deutsche-bank.de^
+@@||email.uat.business.deutsche-bank.de^
 @@||exodus-wallet.global.ssl.fastly.net^
 @@||ferhfw.oss-cn-hongkong.aliyuncs.com^
 @@||firebasedynamiclinks.googleapis.com^
@@ -4730,6 +4918,7 @@
 @@||activity-1254383113.file.myqcloud.com^
 @@||apd-pcdnwxlogin.teg.tencent-cloud.net^
 @@||cloudauth-vpc.cn-beijing.aliyuncs.com^
+@@||data.alerts.business.deutsche-bank.de^
 @@||dongtukj.oss-cn-hongkong.aliyuncs.com^
 @@||egestorusms2026.blob.core.windows.net^
 @@||etc33.oss-ap-southeast-1.aliyuncs.com^
@@ -4737,6 +4926,7 @@
 @@||js-sec.indexww.com.cdn.cloudflare.net^
 @@||lf-webcast-gr-sourcecdn.bytegecko.com^
 @@||lf9-open-ma-pkg-sign.bytemastatic.com^
+@@||links.commercialemails.lloydsbank.com^
 @@||log.v-videoapp.com.cdn.cloudflare.net^
 @@||matomo.taxdome.com.cdn.cloudflare.net^
 @@||mobappconfig.securities.eastmoney.com^
@@ -4765,6 +4955,7 @@
 @@||cnmiothubappstna.blob.core.windows.net^
 @@||connectivitycheck.platform.hicloud.com^
 @@||dressimage.img-cn-beijing.aliyuncs.com^
+@@||email.alerts.business.deutsche-bank.de^
 @@||errnotice.oss-cn-shenzhen.aliyuncs.com^
 @@||facai383.oss-cn-guangzhou.aliyuncs.com^
 @@||lf*-webcast-cdn-tos-ncdn.bytegecko.com^
@@ -4781,6 +4972,7 @@
 @@||bucket-ynote-online-cdn.note.youdao.com^
 @@||cnsistemingreso.z1.web.core.windows.net^
 @@||commondata.oss-cn-hangzhou.aliyuncs.com^
+@@||data.notification.investmentbank.db.com^
 @@||laowangappb93ibiu.cihiu487giuew87lk.xyz^
 @@||linking-data-drcn.hispace.dbankcloud.cn^
 @@||matomo.isula.corsica.cdn.cloudflare.net^
@@ -4800,9 +4992,11 @@
 @@||apd-pcdnieghplogin.teg.tencent-cloud.net^
 @@||apd-pcdniegwzlogin.teg.tencent-cloud.net^
 @@||believable16442130.blob.core.windows.net^
+@@||content.connexion.monespace.hellobank.fr^
 @@||crowdstrikebsodfix.blob.core.windows.net^
 @@||doc-0s-44-docstext.googleusercontent.com^
 @@||doc-10-44-docstext.googleusercontent.com^
+@@||email.notification.investmentbank.db.com^
 @@||exteriorenlinea.z13.web.core.windows.net^
 @@||line3-statics-h5-mobile-api.biligame.net^
 @@||log-alibaba-taobao-douyin.cdn.bcebos.com^
@@ -4824,10 +5018,12 @@
 @@||ap-southeast-1-ga.device.saf.aliyuncs.com^
 @@||consumerapp-1251779293.image.myqcloud.com^
 @@||countly-api.mysugr.com.cdn.cloudflare.net^
+@@||data.uat.alerts.business.deutsche-bank.de^
 @@||facaishunli1.oss-cn-hongkong.aliyuncs.com^
 @@||imgservices-1252317822.image.myqcloud.com^
 @@||kmmgoogle.oss-ap-southeast-1.aliyuncs.com^
 @@||l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com^
+@@||links.emails.international.lloydsbank.com^
 @@||sgtm.tourist-online.de.cdn.cloudflare.net^
 @@||titlestorageeus0404.blob.core.windows.net^
 @@||wwwiiisss.oss-ap-northeast-1.aliyuncs.com^
@@ -4846,6 +5042,7 @@
 @@||datasync-dev-prod-drcn.cloud.dbankcloud.cn^
 @@||dongfang-2026.oss-cn-hangzhou.aliyuncs.com^
 @@||dreemdmbabys.oss-cn-guangzhou.aliyuncs.com^
+@@||email.uat.alerts.business.deutsche-bank.de^
 @@||gaode11223.oss-ap-southeast-7.aliyuncs.com^
 @@||kuakuawenjian.oss-cn-hangzhou.aliyuncs.com^
 @@||matomo.national-bank.de.cdn.cloudflare.net^
