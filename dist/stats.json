@@ -1,18 +1,18 @@
 {
   "builder": "AGH-Builder",
   "version": "2.9.3",
-  "generated_at": "2026-12-27 13:13:01",
+  "generated_at": "2026-12-27 20:56:18",
   "sources": {
     "https://big.oisd.nl/": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 218640,
-      "kept_black": 218629,
+      "lines": 218755,
+      "kept_black": 218744,
       "kept_allow": 0,
       "kept_regex": 0,
       "skipped": {
-        "total": 218640,
-        "kept": 218629,
+        "total": 218755,
+        "kept": 218744,
         "comment": 10,
         "element": 0,
         "js": 0,
@@ -63,13 +63,13 @@
     "https://adrules.top/dns.txt": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 231086,
-      "kept_black": 231075,
+      "lines": 231232,
+      "kept_black": 231221,
       "kept_allow": 0,
       "kept_regex": 1,
       "skipped": {
-        "total": 231086,
-        "kept": 231076,
+        "total": 231232,
+        "kept": 231222,
         "comment": 9,
         "element": 0,
         "js": 0,
@@ -139,13 +139,13 @@
     "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 209335,
-      "kept_black": 208914,
+      "lines": 209432,
+      "kept_black": 209011,
       "kept_allow": 32,
       "kept_regex": 21,
       "skipped": {
-        "total": 209335,
-        "kept": 208967,
+        "total": 209432,
+        "kept": 209064,
         "comment": 9,
         "element": 0,
         "js": 0,
@@ -215,13 +215,13 @@
     "https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_medium.txt": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 352649,
-      "kept_black": 351970,
+      "lines": 350144,
+      "kept_black": 349465,
       "kept_allow": 176,
       "kept_regex": 58,
       "skipped": {
-        "total": 352649,
-        "kept": 352204,
+        "total": 350144,
+        "kept": 349699,
         "comment": 39,
         "element": 0,
         "js": 0,
@@ -234,13 +234,13 @@
     "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 241501,
-      "kept_black": 241487,
+      "lines": 239357,
+      "kept_black": 239343,
       "kept_allow": 0,
       "kept_regex": 0,
       "skipped": {
-        "total": 241501,
-        "kept": 241487,
+        "total": 239357,
+        "kept": 239343,
         "comment": 13,
         "element": 0,
         "js": 0,
@@ -272,20 +272,20 @@
     "https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 17678,
-      "kept_black": 5683,
+      "lines": 17675,
+      "kept_black": 5687,
       "kept_allow": 11,
       "kept_regex": 0,
       "skipped": {
-        "total": 17678,
-        "kept": 5694,
+        "total": 17675,
+        "kept": 5698,
         "comment": 868,
         "element": 5370,
         "js": 0,
         "path": 4335,
         "modifier": 817,
         "ip": 10,
-        "invalid": 584
+        "invalid": 577
       }
     },
     "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt": {
@@ -463,10 +463,10 @@
     "force_write": false
   },
   "dedup": {
-    "blacklist": 539890,
+    "blacklist": 540089,
     "allowlist": 5117,
     "regex": 61,
-    "total": 545068
+    "total": 545267
   },
   "sanitize": {
     "never_allow_dropped": 126,
@@ -482,47 +482,54 @@
   },
   "diff": {
     "black": {
-      "prev": 539836,
-      "now": 539951,
-      "added": 128,
-      "removed": 13,
-      "unchanged": 539823,
+      "prev": 539951,
+      "now": 540150,
+      "added": 743,
+      "removed": 544,
+      "unchanged": 539407,
       "added_samples": [
-        "||1kbo6pgdp.com^",
-        "||21b853d90b.com^",
-        "||6lwiboelyzphjqi37bc6e9mwy1.cfd^",
-        "||abbotsbepaste.rest^",
-        "||abyssalquabird.cfd^",
-        "||affileonerier.com^",
-        "||ajkzpgzmdfklp.site^",
-        "||allegrolokalnie.b67f-vvg6dx-vgxr7.lol^",
-        "||annjtaocv.in^",
-        "||aqrkpcttxrghi.website^",
-        "||aukcja-71457432.cfd^",
-        "||aukcja-75396284.cfd^",
-        "||bestandigkapital-app-com.pages.dev^",
-        "||bittradeaibelgie.com^",
-        "||bowlyahsan.com^",
-        "||brevynqell-digital.pages.dev^",
-        "||btcaldoricv394.net^",
-        "||cdkrwpwgucgbq.site^",
-        "||centrum24.erstee.work^",
-        "||daskar5.cfd^"
+        "|v.76768hwj.cn|",
+        "||000446.com^",
+        "||01xray.com^",
+        "||11chan.org^",
+        "||121ae4.rialona.at^",
+        "||123paotui.com^",
+        "||130th.net^",
+        "||1312204633.xyz^",
+        "||17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev^",
+        "||188win.today^",
+        "||1stbankat.com^",
+        "||21at.com^",
+        "||2819clothing.com^",
+        "||33gmail.com^",
+        "||35dl.net^",
+        "||39gmail.com^",
+        "||3dmodelposer.com^",
+        "||3savsvsmn243124151232141.com^",
+        "||4seasonoutfitter.com^",
+        "||5os20-5wt-eee8-tl09p-28-09-2026-hh.pages.dev^"
       ],
       "removed_samples": [
-        "||allegrolokalnie.kuppteraz.bond^",
-        "||amusz.onlineweyfikacyjny.pl^",
-        "||binance-it.net^",
-        "||cintapage69.esy.es^",
-        "||fgtstudosobre.esy.es^",
-        "||fungalhealth.com^",
-        "||inpost.geldontvangst.com^",
-        "||new-vk-login.hol.es^",
-        "||passatxt.com^",
-        "||qangdat.id.vn^",
-        "||thryftasia.com^",
-        "||truly1-incidunt94.cfd^",
-        "||vklogcheck.esy.es^"
+        "|pub.pixels.ai|",
+        "||01axg.xyz^",
+        "||029365amyl.com^",
+        "||0855ss.com^",
+        "||10pack.net^",
+        "||1520.us^",
+        "||1riub.com^",
+        "||23761dsboards-62121sttingsdvice.74-163-88-173.cpanel.site^",
+        "||365fvg003x.cc^",
+        "||38476644.weebly.com^",
+        "||5ah3gda1kx.nexttestdrive.net^",
+        "||74-152-68-160.cprapid.com^",
+        "||76768hwj.cn^",
+        "||7fwyx3zz.whstsapp.bond^",
+        "||816686050-176429476-vvcpiheb-w6le8p2-4404176670.pages.dev^",
+        "||881xtz.com^",
+        "||a-beautifulwoman.net^",
+        "||ad.modellismo.it^",
+        "||adjarabet.click^",
+        "||ads.daidegasforum.com^"
       ]
     },
     "allow": {
@@ -541,8 +548,8 @@
     "dead": []
   },
   "rule_lastseen": {
-    "tracked": 695713,
-    "updated": 388114
+    "tracked": 696359,
+    "updated": 144532
   },
   "stale": {
     "enabled": true,
@@ -573,7 +580,7 @@
   },
   "output": {
     "rules_file": "dist/adguard-home-rules.txt",
-    "rules_count": 539951,
+    "rules_count": 540150,
     "allow_file": "dist/adguard-home-allowlist.txt",
     "allow_count": 5117,
     "hosts_file": null,
