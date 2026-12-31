@@ -1,18 +1,18 @@
 {
   "builder": "AGH-Builder",
   "version": "2.9.3",
-  "generated_at": "2026-12-31 20:03:02",
+  "generated_at": "2027-01-01 04:50:04",
   "sources": {
     "https://big.oisd.nl/": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 220806,
-      "kept_black": 220795,
+      "lines": 220841,
+      "kept_black": 220830,
       "kept_allow": 0,
       "kept_regex": 0,
       "skipped": {
-        "total": 220806,
-        "kept": 220795,
+        "total": 220841,
+        "kept": 220830,
         "comment": 10,
         "element": 0,
         "js": 0,
@@ -63,13 +63,13 @@
     "https://adrules.top/dns.txt": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 234172,
-      "kept_black": 234161,
+      "lines": 234324,
+      "kept_black": 234313,
       "kept_allow": 0,
       "kept_regex": 1,
       "skipped": {
-        "total": 234172,
-        "kept": 234162,
+        "total": 234324,
+        "kept": 234314,
         "comment": 9,
         "element": 0,
         "js": 0,
@@ -139,13 +139,13 @@
     "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 213087,
-      "kept_black": 212666,
+      "lines": 213265,
+      "kept_black": 212844,
       "kept_allow": 32,
       "kept_regex": 21,
       "skipped": {
-        "total": 213087,
-        "kept": 212719,
+        "total": 213265,
+        "kept": 212897,
         "comment": 9,
         "element": 0,
         "js": 0,
@@ -215,13 +215,13 @@
     "https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_medium.txt": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 353486,
-      "kept_black": 352807,
+      "lines": 353693,
+      "kept_black": 353014,
       "kept_allow": 176,
       "kept_regex": 58,
       "skipped": {
-        "total": 353486,
-        "kept": 353041,
+        "total": 353693,
+        "kept": 353248,
         "comment": 39,
         "element": 0,
         "js": 0,
@@ -233,21 +233,21 @@
     },
     "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt": {
       "is_allow_source": false,
-      "ok": false,
-      "lines": 0,
-      "kept_black": 0,
+      "ok": true,
+      "lines": 242409,
+      "kept_black": 242395,
       "kept_allow": 0,
       "kept_regex": 0,
       "skipped": {
-        "total": 0,
-        "kept": 0,
-        "comment": 0,
+        "total": 242409,
+        "kept": 242395,
+        "comment": 13,
         "element": 0,
         "js": 0,
         "path": 0,
         "modifier": 0,
         "ip": 0,
-        "invalid": 0
+        "invalid": 1
       }
     },
     "https://adguardteam.github.io/HostlistsRegistry/assets/filter_3.txt": {
@@ -329,13 +329,13 @@
     "https://adguardteam.github.io/AdguardFilters/ChineseFilter/sections/adservers.txt": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 213,
-      "kept_black": 107,
+      "lines": 216,
+      "kept_black": 110,
       "kept_allow": 0,
       "kept_regex": 1,
       "skipped": {
-        "total": 213,
-        "kept": 108,
+        "total": 216,
+        "kept": 111,
         "comment": 23,
         "element": 0,
         "js": 0,
@@ -463,10 +463,10 @@
     "force_write": false
   },
   "dedup": {
-    "blacklist": 524201,
+    "blacklist": 545325,
     "allowlist": 5117,
     "regex": 61,
-    "total": 529379
+    "total": 550503
   },
   "sanitize": {
     "never_allow_dropped": 126,
@@ -482,12 +482,34 @@
   },
   "diff": {
     "black": {
-      "prev": 545041,
-      "now": 524262,
-      "added": 1569,
-      "removed": 22348,
-      "unchanged": 522693,
+      "prev": 524262,
+      "now": 545386,
+      "added": 22418,
+      "removed": 1294,
+      "unchanged": 522968,
       "added_samples": [
+        "||0--4.com^",
+        "||0-0-0checkmate.com^",
+        "||0-0-7.site^",
+        "||0-0.fr^",
+        "||0-0asia.com^",
+        "||0-100mph.com^",
+        "||0-2.net^",
+        "||0-3.org^",
+        "||0-31.com^",
+        "||0-60acceleration.com^",
+        "||0-84.com^",
+        "||0-b.info^",
+        "||0-downpayment.com^",
+        "||0-emission.com^",
+        "||0-eve.com^",
+        "||0-gravity.com^",
+        "||0-hassle-search-engine-submission.com^",
+        "||0-lab.com^",
+        "||0-mile.com^",
+        "||0-ml.com^"
+      ],
+      "removed_samples": [
         "|1.guyaheng.com|",
         "|111ol.111ol.com|",
         "|111ol.com|",
@@ -508,28 +530,6 @@
         "|ad.lionmobi.com|",
         "|adbkwai.com|",
         "|adhslx.com|"
-      ],
-      "removed_samples": [
-        "|m.tfeic.com|",
-        "|nchap.com|",
-        "|qqdwz.com|",
-        "|sxjkc.cn|",
-        "|toufangzhe.cn|",
-        "||0--4.com^",
-        "||0-0-0checkmate.com^",
-        "||0-0-7.site^",
-        "||0-0.fr^",
-        "||0-0asia.com^",
-        "||0-100mph.com^",
-        "||0-2.net^",
-        "||0-3.org^",
-        "||0-31.com^",
-        "||0-60acceleration.com^",
-        "||0-84.com^",
-        "||0-b.info^",
-        "||0-downpayment.com^",
-        "||0-emission.com^",
-        "||0-eve.com^"
       ]
     },
     "allow": {
@@ -548,16 +548,16 @@
     "dead": []
   },
   "rule_lastseen": {
-    "tracked": 706378,
-    "updated": 35490
+    "tracked": 706788,
+    "updated": 546
   },
   "stale": {
     "enabled": true,
     "mode": "observe_only",
     "local": 3532,
     "checked": 800,
-    "nx2": 271,
-    "upstream_alive": 10,
+    "nx2": 270,
+    "upstream_alive": 9,
     "candidates": 261,
     "dropped": 0,
     "sample": [
@@ -580,7 +580,7 @@
   },
   "output": {
     "rules_file": "dist/adguard-home-rules.txt",
-    "rules_count": 524262,
+    "rules_count": 545386,
     "allow_file": "dist/adguard-home-allowlist.txt",
     "allow_count": 5117,
     "hosts_file": null,
