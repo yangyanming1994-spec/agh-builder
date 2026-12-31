@@ -1,18 +1,18 @@
 {
   "builder": "AGH-Builder",
   "version": "2.9.3",
-  "generated_at": "2026-12-31 04:39:00",
+  "generated_at": "2026-12-31 10:21:26",
   "sources": {
     "https://big.oisd.nl/": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 220377,
-      "kept_black": 220366,
+      "lines": 220777,
+      "kept_black": 220766,
       "kept_allow": 0,
       "kept_regex": 0,
       "skipped": {
-        "total": 220377,
-        "kept": 220366,
+        "total": 220777,
+        "kept": 220766,
         "comment": 10,
         "element": 0,
         "js": 0,
@@ -63,13 +63,13 @@
     "https://adrules.top/dns.txt": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 233917,
-      "kept_black": 233906,
+      "lines": 234071,
+      "kept_black": 234060,
       "kept_allow": 0,
       "kept_regex": 1,
       "skipped": {
-        "total": 233917,
-        "kept": 233907,
+        "total": 234071,
+        "kept": 234061,
         "comment": 9,
         "element": 0,
         "js": 0,
@@ -139,13 +139,13 @@
     "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 212852,
-      "kept_black": 212431,
+      "lines": 212950,
+      "kept_black": 212529,
       "kept_allow": 32,
       "kept_regex": 21,
       "skipped": {
-        "total": 212852,
-        "kept": 212484,
+        "total": 212950,
+        "kept": 212582,
         "comment": 9,
         "element": 0,
         "js": 0,
@@ -234,13 +234,13 @@
     "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 242293,
-      "kept_black": 242279,
+      "lines": 242409,
+      "kept_black": 242395,
       "kept_allow": 0,
       "kept_regex": 0,
       "skipped": {
-        "total": 242293,
-        "kept": 242279,
+        "total": 242409,
+        "kept": 242395,
         "comment": 13,
         "element": 0,
         "js": 0,
@@ -272,13 +272,13 @@
     "https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt": {
       "is_allow_source": false,
       "ok": true,
-      "lines": 17711,
-      "kept_black": 5722,
+      "lines": 17715,
+      "kept_black": 5726,
       "kept_allow": 11,
       "kept_regex": 0,
       "skipped": {
-        "total": 17711,
-        "kept": 5733,
+        "total": 17715,
+        "kept": 5737,
         "comment": 868,
         "element": 5370,
         "js": 0,
@@ -463,10 +463,10 @@
     "force_write": false
   },
   "dedup": {
-    "blacklist": 544547,
+    "blacklist": 544980,
     "allowlist": 5117,
     "regex": 61,
-    "total": 549725
+    "total": 550158
   },
   "sanitize": {
     "never_allow_dropped": 126,
@@ -482,34 +482,13 @@
   },
   "diff": {
     "black": {
-      "prev": 544340,
-      "now": 544608,
-      "added": 607,
-      "removed": 339,
-      "unchanged": 544001,
+      "prev": 544608,
+      "now": 545041,
+      "added": 493,
+      "removed": 60,
+      "unchanged": 544548,
       "added_samples": [
-        "|pub.pixels.ai|",
-        "||10f08b9ab4.d033093f1f.com^",
-        "||193jq6xx.cn^",
-        "||1i6h3c0gnw.com^",
-        "||1vrjr5pt8iu7xne3ve72.rest^",
-        "||2nuea-1h2-5mqb-cqrjy-11122026-aa.pages.dev^",
-        "||54y75qvw8ojzkh.rest^",
-        "||5mzuht7r6wqx1oa36.cixwo-uina.in.net^",
-        "||7k89cry4xeb41mn95mw4.cfd^",
-        "||97582940-4ufn732hgn3k0.pages.dev^",
-        "||a235.aleteia.org^",
-        "||a235.beaumontenterprise.com^",
-        "||a235.chron.com^",
-        "||a235.ctnews.com^",
-        "||a235.ctpost.com^",
-        "||a235.gametimect.com^",
-        "||a235.greenstate.com^",
-        "||a235.greenwichtime.com^",
-        "||a235.lmtonline.com^",
-        "||a235.michigansthumb.com^"
-      ],
-      "removed_samples": [
+        "||10e7c46519.com^",
         "||128tyesy.vercel.app^",
         "||129tyesy.vercel.app^",
         "||130tyesy.vercel.app^",
@@ -528,8 +507,29 @@
         "||174tyesy.vercel.app^",
         "||175tyesy.vercel.app^",
         "||176tyesy.vercel.app^",
-        "||177tyesy.vercel.app^",
-        "||178tyesy.vercel.app^"
+        "||177tyesy.vercel.app^"
+      ],
+      "removed_samples": [
+        "|pub.pixels.ai|",
+        "||614973825.sbs^",
+        "||6b2e6fbd65.10e7c46519.com^",
+        "||ahie.top^",
+        "||ample-quotelure.info^",
+        "||ample-quotelure.top^",
+        "||amplequotelures.com^",
+        "||analytics.pixels.ai^",
+        "||bonoivu.com^",
+        "||bontent.powvideo.net^",
+        "||bxbzoxx-checkcheckcheckcheckcheckcheckcheckcheckche-check.click^",
+        "||crownpeak.com^",
+        "||dl.buberkuber.com^",
+        "||dl.xvlhj.pw^",
+        "||dxrncst.bond^",
+        "||feedback-pa.clients6.google.com^",
+        "||fgtsaquecaixa.esy.es^",
+        "||fondo-riservato-ai.club^",
+        "||fy.mavisnaives.cfd^",
+        "||get-file2.icu^"
       ]
     },
     "allow": {
@@ -548,16 +548,16 @@
     "dead": []
   },
   "rule_lastseen": {
-    "tracked": 705730,
-    "updated": 15254
+    "tracked": 705970,
+    "updated": 501719
   },
   "stale": {
     "enabled": true,
     "mode": "observe_only",
     "local": 3532,
     "checked": 800,
-    "nx2": 275,
-    "upstream_alive": 14,
+    "nx2": 270,
+    "upstream_alive": 9,
     "candidates": 261,
     "dropped": 0,
     "sample": [
@@ -580,7 +580,7 @@
   },
   "output": {
     "rules_file": "dist/adguard-home-rules.txt",
-    "rules_count": 544608,
+    "rules_count": 545041,
     "allow_file": "dist/adguard-home-allowlist.txt",
     "allow_count": 5117,
     "hosts_file": null,
